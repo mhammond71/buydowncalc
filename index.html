@@ -12,7 +12,9 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:960px;margin:0 auto;padding:20px 16px 40px}
-.brand{display:flex;justify-content:center;margin:0 0 14px}.brand img{display:block;width:min(280px,70%);height:auto;padding:8px 12px;border-radius:12px;background:#fff}
+/* .brand{display:flex;justify-content:center;margin:0 0 14px}.brand img{display:block;width:min(280px,70%);height:auto;padding:8px 12px;border-radius:12px;background:#fff} */
+.brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0}.brand>div{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}.brand p{margin:0;font-size:14px}.brand a{color:var(--accent)!important;text-decoration:underline}
+
 h1{font-size:1.5rem;margin:0 0 4px;text-align:center}
 .sub{color:var(--muted);margin:0 0 18px;font-size:.92rem;text-align:center}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
